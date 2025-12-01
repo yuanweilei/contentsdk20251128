@@ -5,7 +5,7 @@ import { combineImportEntries, defaultImportEntries } from '@sitecore-content-sd
 
 import { useEffect } from 'react';
 import React from 'react';
-import { Placeholder, CdpHelper, useSitecore } from '@sitecore-content-sdk/nextjs';
+import { Placeholder, Text, Link, useSitecore, RichText, CdpHelper } from '@sitecore-content-sdk/nextjs';
 import Head from 'next/head';
 import client from 'lib/sitecore-client';
 import Image from 'next/image';
@@ -26,8 +26,11 @@ const importMap = [
     module: '@sitecore-content-sdk/nextjs',
     exports: [
       { name: 'Placeholder', value: Placeholder },
-      { name: 'CdpHelper', value: CdpHelper },
+      { name: 'Text', value: Text },
+      { name: 'Link', value: Link },
       { name: 'useSitecore', value: useSitecore },
+      { name: 'RichText', value: RichText },
+      { name: 'CdpHelper', value: CdpHelper },
     ]
   },
   {
